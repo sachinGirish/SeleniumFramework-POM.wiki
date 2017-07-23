@@ -1,6 +1,6 @@
-Welcome to the SeleniunmFramework-POM wiki!
+Welcome to the SeleniumFramework-POM wiki!
 
 
-![Framework-POM](https://github.com/sachinGirish/SeleniunmFramework-POM/blob/master/pom.jpg)
+![Framework-POM](https://github.com/sachinGirish/SeleniumFramework-POM/blob/master/pom.jpg)
 
-![SeleniunmDriver](https://github.com/sachinGirish/SeleniunmFramework-POM/blob/master/seleniumpoint_framework.png)
+![SeleniumDriver](https://github.com/sachinGirish/SeleniumFramework-POM/blob/master/seleniumpoint_framework.png)
